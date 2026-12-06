@@ -10,15 +10,21 @@ Deterministic: the same bytes on every run. Python standard library only.
 
 import os
 
-ENTRY = (
+_CALL = (
     "ETH rejects $1,420\u2013$1,430 tomorrow and slides back toward $1,312. "
     "Sunday\u2019s bounce from $1,243 to $1,410 ran on thin books with no new "
     "buyers \u2014 ETH ETF outflows continued ($155M on Dec 3, ~$70M since) "
     "and a Fed hike is 92% priced for Wednesday, so Monday\u2019s real flow "
     "meets the Dec 5 high of $1,429 and sells it. The $1,420\u2013$1,430 band "
-    "is where the crash started, not where it ends. Invalid if ETH closes a "
-    "day above $1,430: that would mean buyers, not sellers, own the tape."
+    "is where the crash started, not where it ends. "
 )
+
+_INVALIDATION = (
+    "Invalid if ETH closes a day above $1,430: that would mean buyers, "
+    "not sellers, own the tape."
+)
+
+ENTRY = _CALL + _INVALIDATION
 
 
 def main():
