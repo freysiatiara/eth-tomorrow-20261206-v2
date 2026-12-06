@@ -1,0 +1,68 @@
+# Candidates — ETH Tomorrow (v2)
+
+v1 (standing entry, submission 01a24734-b0cb-7192-9acc-ed1411443d2f, 469 chars):
+"ETH squeezes to $1,420-$1,440 tomorrow as crowded shorts get trapped. The crash flipped positioning: after a 20% drop in two days, late shorts piled in below $1,300 expecting $1,200, and funding is now paying longs. Sunday's thin books mean a push through $1,360 forces those shorts to buy back in a market with almost no offers, and the squeeze feeds itself to $1,420. Invalid if ETH closes a 4H candle below $1,280: that would mean shorts are in control, not trapped."
+R1 #680/1605, R2 #1362/2253, score 0.524094 (live). Paid top 3 — v1 is NOT in a paid zone.
+
+Judge criteria (RULES, in order): (1) clear call + thesis + invalidation
+level as a concrete price/condition; (2) causal mechanism naming flows,
+liquidity, catalysts, levels, or positioning; (3) invalidation precise and
+checkable. A call that lands right by luck is NOT stronger than one whose
+reasoning holds up. Length for its own sake does not count. Entry cap: 600 chars.
+
+## ETH now — Sunday 6 December 2026 ~11:52 UTC (web search, live)
+
+- ETH ~$1,400–1,413 (Finnhub 11:46 UTC: $1,407.9). Dec 6 candle: open
+  $1,329.8, high ~$1,419.9, low $1,327, +6% on the day.
+- Dec 5: open $1,414.43, high $1,429.44, low $1,243.2, close $1,329.78.
+  Dec 4: open $1,614.47, low $1,300, close $1,414.43. Dec 3 close $1,614.46.
+- v1's squeeze has largely PLAYED OUT already: price pushed through $1,360
+  and is sitting at $1,410, high $1,422.73 — its $1,420–$1,440 target is
+  nearly reached and its $1,280 invalidation is far away and uninformative.
+- Flows: ETH ETF outflows $155.3M Dec 3, ~$70M since; $600M liquidations.
+  Support: $1,312 pivot, $1,284 floor, $1,243 low. Resistance: $1,420–$1,429
+  (Dec 5 high $1,429.44, today's high $1,422.73), ceiling $1,520.
+- Ahead: Fed decision Wed 9 Dec, ~92–94% chance of a quarter-point HIKE.
+  5 sessions -16.18%, 1 month -37.72%.
+
+## 5 fresh candidates (all written in this session, none repeats v1)
+
+K1 — FADE THE BOUNCE (473 chars): "ETH rejects $1,420–$1,430 tomorrow and slides back toward $1,312. Sunday's bounce from $1,243 to $1,410 ran on thin books with no new buyers — ETH ETF outflows continued ($155M on Dec 3, ~$70M since) and a Fed hike is 92% priced for Wednesday, so Monday's real flow meets the Dec 5 high of $1,429 and sells it. The $1,420–$1,430 band is where the crash started, not where it ends. Invalid if ETH closes a day above $1,430: that would mean buyers, not sellers, own the tape."
+
+K2 — CONTINUATION SQUEEZE (~480 chars): "ETH squeezes to $1,480–$1,520 tomorrow as the bounce turns into a short-covering cascade. Sunday's recovery reclaimed $1,400 on rising volume and funding is still paying longs, so Monday's CME reopen forces remaining shorts to cover into the Dec 3 breakdown shelf at $1,520. Invalid if ETH closes a day below $1,360: that would mean the bounce was thin-book noise, not covering."
+
+K3 — RANGE CHOP (~430 chars): "ETH chops $1,330–$1,420 tomorrow as nobody wants to own size into Fed week. The crash is over but so is the bounce: ETF outflows and a 92%-priced hike cap rallies at $1,420 while dip buyers defend $1,330, so price grinds sideways until Wednesday. Invalid if ETH closes a day outside $1,330–$1,420: a close beyond either edge means a real trend, not chop."
+
+K4 — SWEEP THEN RECOVER (~470 chars): "ETH sweeps $1,280 tomorrow, then closes back near $1,360–$1,400. Monday's CME reopen gaps down through the $1,312 pivot and hunts stops below $1,300 in thin pre-Fed liquidity, but the sweep exhausts sellers the way the $1,243 low did on Saturday, and dip buyers step back in. Invalid if ETH closes a day below $1,280: that would mean the sweep found real supply, not stops."
+
+K5 — BREAKOUT (~450 chars): "ETH closes above $1,430 tomorrow and runs to $1,500–$1,520. The bounce already reclaimed $1,400 with the strongest volume since the crash, RSI is pinned at historic oversold, and a daily close above the Dec 5 high of $1,429 breaks the downtrend and forces systematic buyers in. Invalid if ETH closes a day below $1,360: that would mean momentum failed at the first real test."
+
+## Pairwise vs v1 (judge criteria in order)
+
+- K1 vs v1: K1 wins decisively — v1's target is nearly reached and its
+  invalidation is stale; K1 names fresh levels ($1,429 high, $1,312 pivot),
+  a fresh catalyst (Monday ETF/CME flow + Fed hike), and a tight
+  invalidation ($1,430 daily close). Opposite side, different mechanism.
+- K2 vs v1: v1 wins narrowly — K2 is the same squeeze mechanism as v1 with
+  a higher target; not a distinct argument, and it leans on momentum lore.
+- K3 vs v1: v1 wins — a range call is fence-sitting; criterion 1 wants a
+  clear call, and K3's invalidation is a two-sided band, not a level.
+- K4 vs v1: K4 wins narrowly — distinct sweep mechanism with a real
+  catalyst (CME reopen gap-down), but its $1,280 level is v1's own
+  invalidation level, so it is partly derivative of v1.
+- K5 vs v1: v1 wins — K5's breakout has no fresh mechanism beyond momentum
+  and oversold RSI; v1's squeeze argument is more detailed.
+
+## Round 2 — king of the hill
+
+- K1 vs K4: K1 wins — K1's rejection reads today's observed high
+  ($1,422.73) directly as resistance and ties it to Monday flow; K4's sweep
+  needs a fresh gap-down that no flow data supports, and its key level is
+  borrowed from v1.
+- K1 vs K2/K3/K5: K1 wins each — the others lost to v1 or tied it; K1 is
+  the only candidate that beats v1 decisively.
+
+## Winner
+
+K1 — fade the bounce: reject $1,420–$1,430, slide toward $1,312, invalid
+on a daily close above $1,430. Runner-up: K4 (sweep $1,280, recover).
